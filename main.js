@@ -40,8 +40,7 @@ await fetch(lightDataLink)[_0x4ddc51(0x19a)](_0x546714 => _0x546714['json']())[_
 let catapultData, catapultDataLink = 'https://raw.githubusercontent.com/TotallyRealElonMusk/GeoFS-Extra-Maritime-Structures/main/json%20files/catapults.json';
 await fetch(catapultDataLink)['then'](_0x1b4b58 => _0x1b4b58['json']())[_0x4ddc51(0x19a)](_0x3bddaf => catapultData = _0x3bddaf), window[_0x4ddc51(0xf6)] = {}, collState[_0x4ddc51(0x11a)] = !![], collState[_0x4ddc51(0x15e)] = {}, collState[_0x4ddc51(0x15d)] = {};
 const R = 6.378;
-var EPSILON = 1.1102230246251565e-16,
-    ERRBOUND3 = (0x3 + 0x10 * EPSILON) * EPSILON;
+var ERRBOUND3 = (0x3 + 0x10 * EPSILON) * EPSILON;
 let prevObj = [{
         'name': _0x4ddc51(0x13b)
     }],
